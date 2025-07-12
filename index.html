@@ -77,7 +77,7 @@
                     <div class="publication-links">
                          <!-- Arxiv PDF link -->
                       <span class="link-block">
-                        <a href="https://andrewjohngilbert.github.io/ContentARCs/assets/Content_ARCs___CADE_2025.pdf" target="_blank"
+                        <a href="https://andrewjohngilbert.github.io/ContentARCs/assets/KarCADE2025_Content ARCsPaper.pdf" target="_blank"
                         class="external-link button is-normal is-rounded is-dark">
                         <span class="icon">
                           <i class="fas fa-file-pdf"></i>
@@ -86,17 +86,29 @@
                       </a>
                     </span>
 
-                    <!-- Supplementary PDF link -->
-<!--                  <span class="link-block">
-                      <a href="static/pdfs/supplementary_material.pdf" target="_blank"
+                    <!-- Presentation PDF link -->
+                  <span class="link-block">
+                      <a href="https://andrewjohngilbert.github.io/ContentARCs/assets/KarCADE2025_Content ARCsPres.pdf" target="_blank"
                       class="external-link button is-normal is-rounded is-dark">
                       <span class="icon">
                         <i class="fas fa-file-pdf"></i>
                       </span>
-                      <span>Supplementary</span>
+                      <span>Presentation</span>
                     </a>
                   </span>
--->  
+ 
+                    <!-- Presentation PDF link -->
+                  <span class="link-block">
+                      <a href="https://arxiv.org/abs/2503.14519" target="_blank"
+                      class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <i class="ai ai-arxiv"></i>
+                      </span>
+                      <span>Presentation</span>
+                    </a>
+                  </span>
+
+
                   <!-- Github link -->
               <!--    <span class="link-block">
                     <a href="https://github.com/YOUR REPO HERE" target="_blank"
@@ -149,22 +161,42 @@
 </section>
 <!-- End paper abstract -->
 
+<!-- Existing Methods Image-->
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <img src="assets/ContextARC_ExistingResults.jpg">
+      <h2 class="subtitle has-text-centered">
+        We also analyse and discuss how existing decentralized content licensing implementations map onto the Content ARCs framework and summarize most relevant systems in this table. A few patterns stand out:
+NFT-based systems focus on ownership and Rights, but they don’t support attribution or downstream Compensation.
+EKILA’s ORA framework, which is an early paper of mine, comes closest to implementing the full ARC stack: it uses C2PA for provenance, NFTs for rights, and micropayments for AI reuse based on visual attribution, but it still lacks a standardized way to represent rights.
+Ocean Protocol and Story Protocol lean into data tokenization and licensing via smart contracts, but skip verification of provenance and attribution.
+Tools like JPEG Trust and Fox Verify support Authenticity quite well, but they largely leave licensing and compensation out of scope.
+Commercial platforms like Bria, ProRata, and Getty focus Compensation, but offer little transparency on their compensation models for creatives
+One key takeaway: no system today fully implements all three ARC phases in a robust and standardised way. This fragmentation highlights the need for common standards—particularly around Rights and Compensation, where current practice is still ad hoc or proprietary.
 
 
-<!-- Paper poster -->
-<!--
+ 
+      </h2>
+    </div>
+  </div>
+</section>
+<!-- End Existing Methods Image -->
+
+<!-- Paper Presentation -->
+
   <section class="hero is-small is-light">
   <div class="hero-body">
     <div class="container">
-      <h2 class="title">Poster</h2>
+      <h2 class="title">Presentation</h2>
 
-      <iframe  src="static/pdfs/sample.pdf" width="100%" height="550">
+      <iframe  src="assets/KarCADE2025_Content ARCsPres.pdf" width="100%" height="550">
           </iframe>
         
       </div>
     </div>
   </section>
-<!--End paper poster -->
+<!--End paper Presentation -->
 
 
 <!--BibTex citation -->
@@ -190,7 +222,7 @@
         <div class="content">
 
           <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
             You are free to borrow the of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
             Commons Attribution-ShareAlike 4.0 International License</a>.
           </p>
