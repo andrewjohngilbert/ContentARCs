@@ -76,37 +76,37 @@
                   <div class="column has-text-centered">
                     <div class="publication-links">
                          <!-- Arxiv PDF link -->
-                      <span class="link-block">
-                        <a href="https://andrewjohngilbert.github.io/ContentARCs/assets/KarCADE2025_Content ARCsPaper.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
+                     <span class="link-block">
+                       <a href="https://andrewjohngilbert.github.io/ContentARCs/assets/KarCADE2025_Content ARCsPaper.pdf" target="_blank"
+                       class="external-link button is-normal is-rounded is-dark" download>
+                       <span class="icon">
+                         <i class="fas fa-file-pdf"></i>
+                       </span>
+                       <span>Download Paper (PDF)</span>
+                     </a>
+                   </span>
 
                     <!-- Presentation PDF link -->
                   <span class="link-block">
                       <a href="https://andrewjohngilbert.github.io/ContentARCs/assets/KarCADE2025_Content ARCsPres.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
+                      class="external-link button is-normal is-rounded is-dark" download>
                       <span class="icon">
                         <i class="fas fa-file-pdf"></i>
                       </span>
-                      <span>Presentation</span>
+                      <span>Download Presentation (PDF)</span>
                     </a>
                   </span>
  
-                    <!-- Presentation PDF link -->
-                  <span class="link-block">
-                      <a href="https://arxiv.org/abs/2503.14519" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="ai ai-arxiv"></i>
-                      </span>
-                      <span>Presentation</span>
-                    </a>
-                  </span>
+                   <!-- Arxiv link -->
+                 <span class="link-block">
+                     <a href="https://arxiv.org/abs/2503.14519" target="_blank"
+                     class="external-link button is-normal is-rounded is-dark">
+                     <span class="icon">
+                       <i class="ai ai-arxiv"></i>
+                     </span>
+                     <span>arXiv</span>
+                   </a>
+                 </span>
 
 
                   <!-- Github link -->
@@ -203,13 +203,20 @@ One key takeaway: no system today fully implements all three ARC phases in a rob
   <section class="section" id="BibTeX">
     <div class="container is-max-desktop content">
       <h2 class="title">BibTeX</h2>
-      <pre><code>@inproceedings{Balan:CADE:2025,
-        AUTHOR = Balan, Kar and  Gilbert Andrew and Collomosse, John",
+      <button class="button is-small is-info" onclick="copyBibtex()">Copy BibTeX</button>
+      <pre><code id="bibtex-entry">@inproceedings{Balan:CADE:2025,
+        AUTHOR = "Balan, Kar and  Gilbert, Andrew and Collomosse, John",
         TITLE = "Content ARCs: Decentralized Content Rights in the Age of Generative AI",
         BOOKTITLE = "International Conference on AI and the Digital Economy (CADE'25)",
         PAGES = "1-10",
         YEAR = "2025",
       }</code></pre>
+      <script>
+      function copyBibtex() {
+        var bib = document.getElementById('bibtex-entry').innerText;
+        navigator.clipboard.writeText(bib);
+      }
+      </script>
     </div>
 </section>
 <!--End BibTex citation -->
