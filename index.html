@@ -1,152 +1,129 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
+
   <meta charset="utf-8">
-  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
-  <!-- Replace the content tag with appropriate information -->
-  <meta name="description" content="The rise of Generative AI (GenAI) has sparked significant debate over balancing the interests of creative rightsholders and AI developers. As GenAI models are trained on vast datasets that often include copyrighted material, questions around fair compensation and proper attribution have become increasingly urgent. To address these challenges, this paper proposes a framework called Content ARCs (Authenticity, Rights, Compensation). By combining open standards for provenance and dynamic licensing with data attribution, and decentralized technologies, Content ARCs create a mechanism for managing rights and compensating creators for using their work in AI training. We characterize several nascent works in the AI data licensing space within Content ARCs and identify where challenges remain to fully implement the end-to-end framework.">
-  <meta property="og:title" content="Content ARCs: Decentralized Content Rights in the Age of Generative AI" />
-  <meta property="og:type" content="website" />
-  <meta property="og:description" content="The rise of Generative AI (GenAI) has sparked significant debate over balancing the interests of creative rightsholders and AI developers. As GenAI models are trained on vast datasets that often include copyrighted material, questions around fair compensation and proper attribution have become increasingly urgent. To address these challenges, this paper proposes a framework called Content ARCs (Authenticity, Rights, Compensation). By combining open standards for provenance and dynamic licensing with data attribution, and decentralized technologies, Content ARCs create a mechanism for managing rights and compensating creators for using their work in AI training. We characterize several nascent works in the AI data licensing space within Content ARCs and identify where challenges remain to fully implement the end-to-end framework."/>
-  <meta property="og:url" content="https://andrewjohngilbert.github.io/ContentARCs/"/>
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
-  <meta property="og:image" content="assets/contentArc_Overview.png" />
-  <meta property="og:image:width" content="1200"/>
-  <meta property="og:image:height" content="630"/>
-
-
-  <meta name="twitter:title" content="Content ARCs: Decentralized Content Rights in the Age of Generative AI" />
-  <meta name="twitter:description" content="The rise of Generative AI (GenAI) has sparked significant debate over balancing the interests of creative rightsholders and AI developers. As GenAI models are trained on vast datasets that often include copyrighted material, questions around fair compensation and proper attribution have become increasingly urgent. To address these challenges, this paper proposes a framework called Content ARCs (Authenticity, Rights, Compensation). By combining open standards for provenance and dynamic licensing with data attribution, and decentralized technologies, Content ARCs create a mechanism for managing rights and compensating creators for using their work in AI training. We characterize several nascent works in the AI data licensing space within Content ARCs and identify where challenges remain to fully implement the end-to-end framework.">
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
-  <meta name="twitter:image" content="static/images/contentArc_Overview.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <!-- Keywords for your paper to be indexed by-->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Content ARCs: Decentralized Content Rights in the Age of Generative AI</title>
+  <meta name="description" content="The rise of Generative AI (GenAI) has sparked significant debate over balancing the interests of creative rightsholders and AI developers.">
   <meta name="keywords" content="Generative AI, Content Authenticity, Content Rights, Compensation, Decentralized Technologies, Data Attribution, Open Standards, Dynamic Licensing">
   <meta name="author" content="Kar Balan, Andrew Gilbert, John Collomosse">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/ContentARCs/">
 
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/ContentARCs/">
+  <meta property="og:title" content="Content ARCs: Decentralized Content Rights in the Age of Generative AI">
+  <meta property="og:description" content="The rise of Generative AI (GenAI) has sparked significant debate over balancing the interests of creative rightsholders and AI developers.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/ContentARCs/assets/contentArc_Overview.png">
+  <meta property="og:image:width" content="5500">
+  <meta property="og:image:height" content="1896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Content ARCs: Decentralized Content Rights in the Age of Generative AI">
+  <meta name="twitter:description" content="The rise of Generative AI (GenAI) has sparked significant debate over balancing the interests of creative rightsholders and AI developers.">
+  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/ContentARCs/assets/contentArc_Overview.png">
 
-  <title>Content ARCs: Decentralized Content Rights in the Age of Generative AI</title>
-  <link rel="icon" type="image/x-icon" href="static/images/favicon-32x32.png">
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
-  rel="stylesheet">
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Content ARCs: Decentralized Content Rights in the Age of Generative AI">
+  <meta name="citation_author" content="Kar Balan">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_author" content="John Collomosse">
+  <meta name="citation_publication_date" content="2025">
+  <meta name="citation_conference_title" content="International Conference on AI and the Digital Economy (CADE)">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/ContentARCs/assets/KarCADE2025_Content%20ARCsPaper.pdf">
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Content ARCs: Decentralized Content Rights in the Age of Generative AI",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Kar Balan"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      },
+      {
+        "@type": "Person",
+        "name": "John Collomosse"
+      }
+    ],
+    "datePublished": "2025",
+    "url": "https://andrewjohngilbert.github.io/ContentARCs/",
+    "description": "The rise of Generative AI (GenAI) has sparked significant debate over balancing the interests of creative rightsholders and AI developers.",
+    "image": "https://andrewjohngilbert.github.io/ContentARCs/assets/contentArc_Overview.png",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "International Conference on AI and the Digital Economy (CADE)"
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="static/images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-  <link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <link rel="stylesheet" href="static/css/project.css">
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script src="static/js/bulma-carousel.min.js"></script>
-  <script src="static/js/bulma-slider.min.js"></script>
-  <script src="static/js/index.js"></script>
+  <script defer src="static/js/project.js"></script>
 </head>
-<body>
+<body class="project-page">
 
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
 
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">Content ARCs: Decentralized Content Rights in the Age of Generative AI </h1>
-            <div class="is-size-5 publication-authors">
-              <!-- Paper authors -->
-              <span class="author-block">
-                <a href="https://www.linkedin.com/in/kar-balan/" target="_blank">Kar Balan</a><sup>[1]</sup>,</span>
-                <span class="author-block">
-                    <a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a><sup>[1]</sup>,</span>
-                  <span class="author-block">
-                    <a href="http://personal.ee.surrey.ac.uk/Personal/J.Collomosse/" target="_blank">John Collomosse</a><sup>[1,2]</sup>
-                  </span>
-                  </div>
-
-                  <div class="is-size-5 publication-authors">
-                    
-                      <a href="https://www.surrey.ac.uk/" target="_blank"> [1] DECaDE Centre for the Decentralized Digital Economy, University of Surrey</a>, <a href="https://research.adobe.com/" target="_blank">[2] Adobe Research</a>
-                      <a href="https://warwick.ac.uk/fac/sci/wmg/news-and-events/events/wmgevents/cade2025/" target="_blank"> International Conference on AI and the Digital Economy (CADE'25) 2025</a>
-                
-                  </div>
-
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- Arxiv PDF link -->
-                     <span class="link-block">
-                       <a href="https://andrewjohngilbert.github.io/ContentARCs/assets/KarCADE2025_Content ARCsPaper.pdf" target="_blank"
-                       class="external-link button is-normal is-rounded is-dark" download>
-                       <span class="icon">
-                         <i class="fas fa-file-pdf"></i>
-                       </span>
-                       <span>Download Paper (PDF)</span>
-                     </a>
-                   </span>
-
-                    <!-- Presentation PDF link -->
-                  <span class="link-block">
-                      <a href="https://andrewjohngilbert.github.io/ContentARCs/assets/KarCADE2025_Content ARCsPres.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark" download>
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Download Presentation (PDF)</span>
-                    </a>
-                  </span>
- 
-                   <!-- Arxiv link -->
-                 <span class="link-block">
-                     <a href="https://arxiv.org/abs/2503.14519" target="_blank"
-                     class="external-link button is-normal is-rounded is-dark">
-                     <span class="icon">
-                       <i class="ai ai-arxiv"></i>
-                     </span>
-                     <span>arXiv</span>
-                   </a>
-                 </span>
-
-
-                  <!-- Github link -->
-              <!--    <span class="link-block">
-                    <a href="https://github.com/YOUR REPO HERE" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
-              -->
-
-                
-            </div>
-          </div>
-        </div>
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">Content ARCs: Decentralized Content Rights in the Age of Generative AI</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://www.linkedin.com/in/kar-balan/" target="_blank" rel="noopener">Kar Balan</a><sup>1</sup>,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a><sup>1</sup>,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/john-collomosse" target="_blank" rel="noopener">John Collomosse</a><sup>1,2</sup></span>
+      </div>
+      <div class="affiliations">
+        <span><sup>1</sup> <a href="https://www.surrey.ac.uk/" target="_blank" rel="noopener">DECaDE Centre for the Decentralized Digital Economy, University of Surrey</a></span>
+        <span><sup>2</sup> <a href="https://research.adobe.com/" target="_blank" rel="noopener">Adobe Research</a></span>
+      </div>
+      <p class="venue">International Conference on AI and the Digital Economy (CADE) 2025</p>
+      <div class="publication-links">
+        <a class="button" href="assets/KarCADE2025_Content%20ARCsPaper.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+        <a class="button" href="https://arxiv.org/abs/2503.14519" target="_blank" rel="noopener"><span class="icon"><i class="ai ai-arxiv" aria-hidden="true"></i></span><span>arXiv</span></a>
+        <a class="button" href="assets/KarCADE2025_Content%20ARCsPres.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-desktop" aria-hidden="true"></i></span><span>Presentation</span></a>
       </div>
     </div>
-  </div>
-</section>
+  </header>
 
-
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section is-tight">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/contentArc_Overview.png">
-      <h2 class="subtitle has-text-centered">
-        Content Authenticity, Rights, and Compensation (ARCs) framework, illustrating how content provenance, identification, licensing, and creator identity enable downstream value generation. Green arrows indicate systems feeding into content provenance, while blue arrows feed into licensing. 
-      </h2>
+      <img src="assets/contentArc_Overview.png" alt="Content Authenticity, Rights, and Compensation (ARCs) framework, illustrating how content provenance, identification, licensing, and creator identity enable…" width="5500" height="1896">
+      <p class="figure-caption is-long">Content Authenticity, Rights, and Compensation (ARCs) framework, illustrating how content provenance, identification, licensing, and creator identity enable downstream value generation. Green arrows indicate systems feeding into content provenance, while blue arrows feed into licensing.</p>
     </div>
   </div>
-</section>
-<!-- End teaser video -->
+  </section>
 
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
+  <section class="section is-band" id="abstract">
+    <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Abstract</h2>
@@ -158,93 +135,60 @@
       </div>
     </div>
   </div>
-</section>
-<!-- End paper abstract -->
+  </section>
 
-<!-- Existing Methods Image-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/ContextARC_ExistingResults.jpg">
-      <h2 class="subtitle has-text-centered">
-        We also analyse and discuss how existing decentralized content licensing implementations map onto the Content ARCs framework and summarize most relevant systems in this table. A few patterns stand out:
+      <h2 class="title is-3">How existing systems compare</h2>
+      <img src="assets/ContextARC_ExistingResults.jpg" alt="We also analyse and discuss how existing decentralized content licensing implementations map onto the Content ARCs framework and summarize most relevant…" width="1406" height="620" loading="lazy">
+      <p class="figure-caption is-long">We also analyse and discuss how existing decentralized content licensing implementations map onto the Content ARCs framework and summarize most relevant systems in this table. A few patterns stand out:
 NFT-based systems focus on ownership and Rights, but they don’t support attribution or downstream Compensation.
 EKILA’s ORA framework, which is an early paper of mine, comes closest to implementing the full ARC stack: it uses C2PA for provenance, NFTs for rights, and micropayments for AI reuse based on visual attribution, but it still lacks a standardized way to represent rights.
 Ocean Protocol and Story Protocol lean into data tokenization and licensing via smart contracts, but skip verification of provenance and attribution.
 Tools like JPEG Trust and Fox Verify support Authenticity quite well, but they largely leave licensing and compensation out of scope.
 Commercial platforms like Bria, ProRata, and Getty focus Compensation, but offer little transparency on their compensation models for creatives
-One key takeaway: no system today fully implements all three ARC phases in a robust and standardised way. This fragmentation highlights the need for common standards—particularly around Rights and Compensation, where current practice is still ad hoc or proprietary.
-
-
- 
-      </h2>
+One key takeaway: no system today fully implements all three ARC phases in a robust and standardised way. This fragmentation highlights the need for common standards—particularly around Rights and Compensation, where current practice is still ad hoc or proprietary.</p>
     </div>
   </div>
-</section>
-<!-- End Existing Methods Image -->
+  </section>
 
-<!-- Paper Presentation -->
-
-  <section class="hero is-small is-light">
-  <div class="hero-body">
+  <section class="section is-band" id="presentation">
     <div class="container">
-      <h2 class="title">Presentation</h2>
-
-      <iframe  src="assets/KarCADE2025_Content ARCsPres.pdf" width="100%" height="550">
-          </iframe>
-        
+      <h2 class="title is-3">Presentation</h2>
+      <iframe class="document-embed" src="assets/KarCADE2025_Content%20ARCsPres.pdf" title="Presentation: Content ARCs: Decentralized Content Rights in the Age of Generative AI" loading="lazy"></iframe>
+      <div class="publication-links">
+        <a class="button" href="assets/KarCADE2025_Content%20ARCsPres.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Open the presentation</span></a>
       </div>
     </div>
   </section>
-<!--End paper Presentation -->
 
-
-<!--BibTex citation -->
   <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <h2 class="title">BibTeX</h2>
-      <button class="button is-small is-info" onclick="copyBibtex()">Copy BibTeX</button>
-      <pre><code id="bibtex-entry">@inproceedings{Balan:CADE:2025,
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Balan:CADE:2025,
         AUTHOR = "Balan, Kar and  Gilbert, Andrew and Collomosse, John",
         TITLE = "Content ARCs: Decentralized Content Rights in the Age of Generative AI",
         BOOKTITLE = "International Conference on AI and the Digital Economy (CADE'25)",
         PAGES = "1-10",
         YEAR = "2025",
       }</code></pre>
-      <script>
-      function copyBibtex() {
-        var bib = document.getElementById('bibtex-entry').innerText;
-        navigator.clipboard.writeText(bib);
-      }
-      </script>
-    </div>
-</section>
-<!--End BibTex citation -->
-
-
-  <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-
-          <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-
-        </div>
       </div>
     </div>
-  </div>
-</footer>
+  </section>
+  </main>
 
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FContentARCs%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FContentARCs%2F&amp;text=Content%20ARCs%3A%20Decentralized%20Content%20Rights%20in%20the%20Age%20of%20Generative%20AI" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
 
-    <!-- End of Statcounter Code -->
-
-  </body>
-  </html>
+</body>
+</html>
